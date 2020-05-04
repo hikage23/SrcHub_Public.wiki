@@ -89,7 +89,7 @@ The technology and concepts we will need is going to be the hardest task to acco
 
 
 ###  Stage 3:
- 
+ ## SEE DOCS FOLDER IN REPO FOR DETAILED ER DIAGRAM AND SCHEMA
 Database Model
 
 ●	ER Diagram
