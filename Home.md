@@ -6,7 +6,7 @@ Sam Bishop | bishops5@tcnj.edu Matt Perino | perinom3@tcnj.edu
 
 Project Github: https://github.com/hikage23/SrcHub_Public
 
-###**See Docs Folder for complete diagrams, schemas, and visuals**
+**See Docs Folder for complete diagrams, schemas, and visuals**
  
 
 ## Stage 2:
