@@ -5,9 +5,11 @@ Numaan Cheema | cheeman1@tcnj.edu | Integration Lead Jon Bernstein | bernstj6@tc
 Sam Bishop | bishops5@tcnj.edu Matt Perino | perinom3@tcnj.edu
 
 Project Github: https://github.com/hikage23/SrcHub_Public
+
+###**See Docs Folder for complete diagrams, schemas, and visuals**
  
 
-###  Stage 2:
+## Stage 2:
 Executive Summary
 
 ●	Need
@@ -88,8 +90,8 @@ The technology and concepts we will need is going to be the hardest task to acco
 
 
 
-###  Stage 3:
- ## SEE DOCS FOLDER IN REPO FOR DETAILED ER DIAGRAM AND SCHEMA
+## Stage 3:
+ ### SEE DOCS FOLDER IN REPO FOR DETAILED ER DIAGRAM AND SCHEMA
 Database Model
 
 ●	ER Diagram
@@ -104,7 +106,7 @@ Diagrammatic representation of the database architecture.
 
 
 
- ###  Stage 4
+ ##  Stage 4
 Design
 
 ●	Demonstrate that all relations in the relational schema are normalized to Boyce-Codd normal form (BCNF).
@@ -199,7 +201,7 @@ The view for shared posts is a little more complicated. We’ll need to keep tra
 An example of the logic for the query that handles users liking a post follows: First, we need to make sure that the user has not liked this article previously. We do this by matching the article name, or some primary key for that article. If the article has already been liked, we enter a new flow that will remove that article from the liked articles. If the article has not been liked before, we will then enter the element into the users liked articles.
 
 
- ###  Stage 5
+ ##  Stage 5
 
 ●	Complete set of queries to satisfy the transaction requirements
 
